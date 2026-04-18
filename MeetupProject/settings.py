@@ -27,7 +27,7 @@ SECRET_KEY = 'django-insecure-cw@o12qbd$if8h&^^dn+-9p2bir#byex153k#hlud^-4zngyht
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["emmanuel-meetup.onrender.com", "http://127.0.0.1:8000"]
 
 AUTH_USER_MODEL='meetup.myUser'
 # Application definition
