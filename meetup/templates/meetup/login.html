@@ -1,0 +1,47 @@
+
+{% extends 'meetup/main.html' %}
+{% load crispy_forms_filters %}
+{%load static%}
+
+{%block title%}Login{%endblock%}
+{%block about %}{%endblock%}
+{%block hero %}{%endblock%}
+{%block causes %}{%endblock%}
+{%block volunteer %}{%endblock%}
+
+{%block help%}
+	<div class="section sec-about mt-4">
+		<div class="container">
+            <div class="row ">
+            <div class="col-md-8 m-auto ">
+                <h2 class="text-center text-primary">Login</h2>
+                <div class="card p-4" >
+<form action="" method="POST" >
+
+        {%csrf_token%}
+      <form action="" method="POST">
+        {%csrf_token%}
+
+        <label for="email" >Email</label>
+        <input type="email" name="email" placeholder="enter email"  class="form-control"/>
+
+         <label for="password">Password</label>
+        <input type="password" name="password" class="form-control"/>
+       
+
+  
+        <button type="submit" class="btn btn-primary">Login</button>
+    </form>
+                </div>
+ 
+     <p>Do not have account? <a href="{% url 'register'%}">register</a></p>
+            </div>
+			
+            </div>
+           
+		</div>
+
+	</div>
+
+	
+{%endblock%}

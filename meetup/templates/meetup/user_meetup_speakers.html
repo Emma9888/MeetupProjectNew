@@ -1,0 +1,69 @@
+
+{% extends 'meetup/main.html' %}
+
+{%load static%}
+
+{%block title%}My speakers{%endblock%}
+{%block about %}{%endblock%}
+{%block hero %}{%endblock%}
+{%block causes %}{%endblock%}
+{%block volunteer %}{%endblock%}
+
+{%block help%}
+	<div class="section cause-section bg-light my-5">
+
+		<div class="container">
+			<div class="row justify-content-center mb-5">
+				<div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="100">
+					<span class="subheading mb-3">My Speakers</span>
+					<h2 class="heading"> My Meetups</h2>
+					<p>Here are the list of recent meetups all over the world, feel free to join any that interest you!</p>
+
+					<div id="features-slider-nav" class="mt-5 d-flex justify-content-center mb-3">
+						<button  class="btn btn-primary prev d-flex align-items-center me-2" data-controls="prev"> <span class="icon-chevron-left"></span> <span class="ms-3">Prev</span></button>
+						<button class="btn btn-primary next d-flex align-items-center" data-controls="next"><span class="me-3">Next</span> <span class="icon-chevron-right"></span></button>
+					</div>
+				</div>
+			</div>	
+		</div>
+
+
+		<div class="container mb-5">
+			<div class="features-slider-wrap position-relative" data-aos="fade-up" data-aos-delay="200">
+				<div class="features-slider" id="features-slider">
+{%for speaker in speaker%}
+					<div class="item">
+						<div class="causes-item bg-white">
+							<table class="table">
+								<tr>
+									<th>#</th>
+									<th>Name</th>
+									<th>Email</th>
+									<th>Meetup name</th>
+								</tr>
+							{%for speaker in speakers%}	
+							<tr>
+						<td>{{speaker.id}}</td>
+						<td>{{speaker.name}}</td>
+						<td>{{speaker.email}}</td>
+						<td>{{speaker.meetup_name}}</td>
+
+								</tr>
+									{%endfor%}
+							</table>
+						</div>
+					</div>
+
+{% endfor%}
+					
+
+
+
+				</div>
+			</div>
+		</div>
+
+
+	</div>
+	
+{%endblock%}

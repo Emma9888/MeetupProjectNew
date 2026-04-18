@@ -1,0 +1,62 @@
+{% extends 'meetup/main.html' %}
+{%load static%}
+{%block title%}Home{%endblock%}
+{%block about %}{%endblock%}
+{%block causes%}
+
+
+<div class="section cause-section bg-light">
+
+		<div class="container">
+			<div class="row justify-content-center mb-5">
+				<div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="100">
+					<span class="subheading mb-3">Meetups</span>
+					<h2 class="heading">Recent Meetups</h2>
+					<p>Here are the list of recent meetups all over the world, feel free to join any that interest you!</p>
+
+					<div id="features-slider-nav" class="mt-5 d-flex justify-content-center">
+						<button  class="btn btn-primary prev d-flex align-items-center me-2" data-controls="prev"> <span class="icon-chevron-left"></span> <span class="ms-3">Prev</span></button>
+						<button class="btn btn-primary next d-flex align-items-center" data-controls="next"><span class="me-3">Next</span> <span class="icon-chevron-right"></span></button>
+					</div>
+				</div>
+			</div>	
+		</div>
+
+
+		<div class="container mb-5">
+			<div class="features-slider-wrap position-relative" data-aos="fade-up" data-aos-delay="200">
+				<div class="features-slider" id="features-slider">
+{%for meetup in meetups%}
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{{meetup.image.url}}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+
+								<h3><a href="#">{{meetup.title | title| truncatewords:4}}</a></h3>
+								<p>{{meetup.description | truncatewords:6}}</p>
+
+                                <div class="mb-2">
+                                    <span  class="me-2 small"> from :{{meetup.from_date}}</span>
+                                     <span  class="me-2  small">from :{{meetup.to_date}}</span>
+									<p> created: {{meetup.create_at |timesince}} ago</p>
+                                </div>
+								<div>
+									<a class="btn btn-primary" href="{% url 'meetup_details' meetup.slug%}">View More</a>
+									
+								</div>
+							</div>
+						</div>
+					</div>
+
+{% endfor%}
+					
+
+
+
+				</div>
+			</div>
+		</div>
+
+
+	</div>
+{%endblock%}

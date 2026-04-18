@@ -1,0 +1,79 @@
+
+{% extends 'meetup/main.html' %}
+
+{%load static%}
+
+{%block title%}User Meetup{%endblock%}
+{%block about %}{%endblock%}
+{%block hero %}{%endblock%}
+{%block causes %}{%endblock%}
+{%block volunteer %}{%endblock%}
+
+{%block help%}
+	<div class="section cause-section bg-light my-5">
+
+		<div class="container">
+			<div class="row justify-content-center mb-5">
+				<div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="100">
+					<span class="subheading mb-3">Meetups</span>
+					<h2 class="heading"> My Meetups</h2>
+					<p>Here are the list of recent meetups all over the world, feel free to join any that interest you!</p>
+
+					<div id="features-slider-nav" class="mt-5 d-flex justify-content-center mb-3">
+						<button  class="btn btn-primary prev d-flex align-items-center me-2" data-controls="prev"> <span class="icon-chevron-left"></span> <span class="ms-3">Prev</span></button>
+						<button class="btn btn-primary next d-flex align-items-center" data-controls="next"><span class="me-3">Next</span> <span class="icon-chevron-right"></span></button>
+					</div>
+				</div>
+			</div>	
+		</div>
+
+
+		<div class="container mb-5">
+			<div class="features-slider-wrap position-relative" data-aos="fade-up" data-aos-delay="200">
+				<div class="features-slider" id="features-slider">
+{%for meetup in meetups%}
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{{meetup.image.url}}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+
+								<h3><a href="#">{{meetup.title | title| truncatewords:4}}</a></h3>
+								<p>{{meetup.description | truncatewords:6}}</p>
+
+                                <div class="mb-2">
+                                    <span  class="me-2 small"> from :{{meetup.from_date}}</span>
+                                     <span  class="me-2  small">from :{{meetup.to_date}}</span>
+									<p> created: {{meetup.create_at |timesince}} ago</p>
+                                </div>
+								<div>
+									<a class="btn btn-primary btn-sm p-2" href="{% url 'meetup_details' meetup.slug%}">View</a>
+                                    <a class="btn btn-secondary btn-sm p-2" href="{% url 'update-meetup' meetup.id%}">Edit</a>
+                                    <a class="btn btn-dark btn-sm p-2" href="{% url 'add-speaker' meetup.slug%}">Add</a>
+                                    <a class="btn btn-danger btn-sm p-2" href="{% url 'delete-meetup' meetup.id%}">delete</a>
+									
+								</div>
+                                <div class="mt-3">
+									<a class="btn btn-primary btn-sm p-2" href="{% url 'user-speakers' request.user.id%}">speakers</a>
+                                    <a class="btn btn-secondary btn-sm p-2" href="{% url 'update-meetup' meetup.id%}">Participants</a>
+                                    
+									
+								</div>
+                                
+
+							</div>
+						</div>
+					</div>
+
+{% endfor%}
+					
+
+
+
+				</div>
+			</div>
+		</div>
+
+
+	</div>
+	
+{%endblock%}

@@ -1,0 +1,38 @@
+
+{% extends 'meetup/main.html' %}
+
+{%load static%}
+
+{%block title%}Delete speaker{%endblock%}
+{%block about %}{%endblock%}
+{%block hero %}{%endblock%}
+{%block causes %}{%endblock%}
+{%block volunteer %}{%endblock%}
+
+{%block help%}
+	<div class="section sec-about mt-4">
+		<div class="container">
+            <div class="row ">
+            <div class="col-md-8 m-auto ">
+                <h3 class="text-center text-primary">Are you sure you want to delete "{{speaker}}"</h3>
+                <div class="card p-4 mt-3" >
+ <form method="POST">
+
+            {% csrf_token %}
+      
+        <a href="{% url 'user-speakers'  request.user.id%}" class="btn btn-primary btn-sm">back</a>
+        <button type="submit" class="btn btn-danger btn-sm"> Delete</button>
+    </form>
+                </div>
+ 
+    
+            </div>
+			
+            </div>
+           
+		</div>
+
+	</div>
+
+	
+{%endblock%}

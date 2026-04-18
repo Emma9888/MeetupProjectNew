@@ -1,0 +1,1 @@
+web:gunicorn MeetupProject.wsgi:application

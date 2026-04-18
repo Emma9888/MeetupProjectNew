@@ -1,0 +1,110 @@
+
+{% extends 'meetup/main.html' %}
+{% load crispy_forms_filters %}
+{%load static%}
+
+{%block title%}{{meetup.title}}{%endblock%}
+{%block about %}{%endblock%}
+{%block hero %}{%endblock%}
+{%block causes %}{%endblock%}
+{%block volunteer %}{%endblock%}
+
+{%block help%}
+	<div class="section sec-about mt-4">
+		<div class="container">
+			<div class="row g-5 justify-content-between">
+				<div class="col-lg-6 has-bg" data-aos="fade-right">
+					<img src="{{meetup.image.url}}" alt="Image" class="img-fluid img-box-shadow rounded">
+				</div>
+				<div class="col-lg-4 align-self-center" data-aos="fade-left" data-aos-delay="100">
+					<span class="subheading mb-3">About meetup</span>
+					<h2 class="text-primary mb-3 fw-bold">{{meetup.title |title}}</h2>
+					<p>{{meetup.description}}</p>
+					<p>
+					A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                                <h2>Want to join our meetup, then register here</h2>
+    <form action="" method="post">
+
+    {%csrf_token%}
+    {{form|crispy}}
+    <button type="submit" class="btn btn-primary">Join</button>
+    </form>
+				</div>
+    
+
+			</div>
+		</div>
+	</div>
+
+	
+	<div class="section sec-features bg-light">
+		<div class="container">
+			<div class="row mb-5">
+				<div class="col-lg-4" data-aos="fade-up">
+					<span class="subheading mb-3">Speakers</span>
+					<h2 class="heading">Who will grace the ocassion</h2>
+				</div>
+				<div class="col-lg-6 text-start" data-aos="fade-up" data-aos-delay="100">
+					<p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+				</div>
+
+			</div>
+		</div>
+
+		<div class="container">
+
+			<div class="features-slider-wrap" data-aos="fade-up" data-aos-delay="100">
+				<div class="features-slider" id="features-slider">
+{% for speaker in speakers %}					
+<div class="item">
+
+						<div class="feature bg-color-1">
+							<img src="{{speaker.image.url}}" alt="Image" class="img-fluid w-50 rounded-circle mb-4">
+
+							<h3 class="mb-0">{{speaker.name | title}}</h3>
+							<span class="text-black-50 mb-3 d-block">CEO, Co-Founder</span>
+							<p class="text-black-50">{{speaker.bio}}</p>
+
+							<a href="#" class="more d-block">Learn More</a>
+						</div>
+
+					</div>
+
+					{%endfor%}
+
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	<div class="section ">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+					<div id="features-slider-nav">
+						<button class="btn btn-primary" class="prev" data-controls="prev">Prev</button>
+						<button class="btn btn-primary" class="next" data-controls="next">Next</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="container-fluid mb-5 ms-4">
+<h1 class="text-primary text-center mb-3 fw-bold"> Participants</h1>
+		<div class="row">
+			{%for part in participants%}
+			<div class="col-md-3">
+				<div class="card">
+					<div class="card-body">
+						<p class="card-title">{{part.name}}</p>
+						<span class="card-text">{{part.email}}</span>
+					</div>
+				</div>
+			</div>
+			{%endfor%}
+		</div>
+	</div>
+{%endblock%}

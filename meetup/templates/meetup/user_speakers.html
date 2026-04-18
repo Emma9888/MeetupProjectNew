@@ -1,0 +1,58 @@
+
+{% extends 'meetup/main.html' %}
+
+{%load static%}
+
+{%block title%}My speakers{%endblock%}
+{%block about %}{%endblock%}
+{%block hero %}{%endblock%}
+{%block causes %}{%endblock%}
+{%block volunteer %}{%endblock%}
+
+{%block help%}
+	<div class="section cause-section bg-light my-5">
+
+		<div class="container">
+			<div class="row justify-content-center mb-5">
+				<div class="col-lg-12 text-center" data-aos="fade-up" data-aos-delay="100">
+					<span class="subheading mb-3">Speakers</span>
+					<h2 class="heading"> My Speakers</h2>
+				<div class="item">
+						<div class="causes-item bg-white">
+							<table class="table">
+								<tr>
+									<th>#</th>
+									<th>Name</th>
+									<th>Email</th>
+									<th>Meetup name</th>
+									<th>Edit</th>
+									<th>Delete</th>
+								</tr>
+							{% for speaker in speakers %}	
+							<tr>
+						<td>{{speaker.id}}</td>
+						<td>{{speaker.name}}</td>
+						<td>{{speaker.email}}</td>
+						<td>{{speaker.meetup_name}}</td>
+						<td><a href="{% url 'edit-speaker' speaker.id %}" class="btn btn-sm btn-primary p-2">Edit</a></td>
+						<td><a href="{% url 'delete-speaker' speaker.id %}" class="btn btb-sm btn-danger p-2">Delete</a></td>
+
+								</tr>
+									{%endfor%}
+							</table>
+						</div>
+					</div>
+
+
+					
+				</div>
+			</div>	
+		</div>
+
+
+		
+
+
+	</div>
+	
+{%endblock%}

@@ -1,0 +1,540 @@
+
+{%load static%}
+<!doctype html>
+<html lang="en">
+<head>
+	<!-- Required meta tags -->
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Untree.co">
+	<link rel="shortcut icon" href="favicon.png">
+
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	
+	<link rel="preconnect" href="https://fonts.gstatic.com">
+	<link href="https://fonts.googleapis.com/css2?family=Roboto&family=Work+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+
+	<link rel="stylesheet" href="{% static 'meetup/fonts/icomoon/style.css'%}">
+	<link rel="stylesheet" href="{% static 'meetup/fonts/flaticon/font/flaticon.css' %}">
+
+	<link rel="stylesheet" href="{% static 'meetup/css/tiny-slider.css' %}">
+	<link rel="stylesheet" href="{% static 'meetup/css/aos.css' %}">
+	<link rel="stylesheet" href="{% static 'meetup/css/flatpickr.min.css'%}">
+	<link rel="stylesheet" href="{% static 'meetup/css/glightbox.min.css' %}">
+	<link rel="stylesheet" href="{% static 'meetup/css/style.css'%}">
+
+	<title>{% block title %}Volunteer &mdash; Free Bootstrap 5 Website Template by Untree.co{% endblock %}</title>
+</head>
+<body>
+
+	<div class="site-mobile-menu site-navbar-target">
+		<div class="site-mobile-menu-header">
+			<div class="site-mobile-menu-close">
+				<span class="icofont-close js-menu-toggle"></span>
+			</div>
+		</div>
+		<div class="site-mobile-menu-body"></div>
+	</div>
+
+	{% include './menu.html'%}
+{%block hero%}
+	<div class="hero overlay" style='background-image: url("{% static 'meetup/images/hero_2.jpg' %}"); '>
+		<div class="container">
+			<div class="row align-items-center justify-content-between">
+				<div class="col-lg-6 text-left">
+					<span class="subheading-white text-white mb-3" data-aos="fade-up">Meet New People</span>
+					<h1 class="heading text-white mb-2" data-aos="fade-up">Increase your visibility, meet new friends</h1>
+					<p data-aos="fade-up" class=" mb-5 text-white lead text-white-50">Break the barriers, meet like minded people and rechape your world.</p>
+					<p data-aos="fade-up"  data-aos-delay="100">
+						<a href="#" class="btn btn-primary me-4 d-inline-flex align-items-center"> <span class="icon-attach_money me-2"></span><span>Donate Now</span></a> 
+						<a href="https://www.youtube.com/watch?v=mwtbEGNABWU" class="text-white glightbox d-inline-flex align-items-center"><span class="icon-play me-2"></span><span>Watch the video</span></a>
+					</p>		
+					
+				</div>
+
+				
+			</div>
+		</div>
+	</div>
+	{%endblock hero%}
+
+	
+
+
+{% block about%}
+
+	<div class="section">
+		<div class="container">
+			<div class="row mb-5 align-items-center justify-content-between">
+				<div class="col-lg-5" data-aos="fade-up" data-aos-delay="0">
+					<span class="subheading mb-3">Who we are</span>
+					<h2 class="heading">About Us</h2>
+					<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ducimus sint quae cumque vitae sed aliquid, voluptatibus, doloremque?</p>
+				</div>
+
+				<div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+					<blockquote>
+						Lorem ipsum dolor sit amet consectetur, adipisicing, elit. Quos deserunt quod, dolores obcaecati. Magni nesciunt architecto, ullam laborum, illum fugit.
+					</blockquote>
+				</div>
+			</div>
+			<div class="row justify-content-between">
+				<div class="col-lg-5 pe-lg-5" data-aos="fade-up" data-aos-delay="200">
+
+					<ul class="nav nav-pills mb-5 custom-nav-pills" id="pills-tab" role="tablist">
+						<li class="nav-item" role="presentation">
+							<button class="nav-link active" id="pills-mission-tab" data-bs-toggle="pill" data-bs-target="#pills-mission" type="button" role="tab" aria-controls="pills-mission" aria-selected="true">Our Mission</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="pills-values-tab" data-bs-toggle="pill" data-bs-target="#pills-values" type="button" role="tab" aria-controls="pills-values" aria-selected="false">Our Values</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="pills-history-tab" data-bs-toggle="pill" data-bs-target="#pills-history" type="button" role="tab" aria-controls="pills-history" aria-selected="false">Our History</button>
+						</li>
+					</ul>
+					<div class="tab-content" id="pills-tabContent">
+						<div class="tab-pane fade show active" id="pills-mission" role="tabpanel" aria-labelledby="pills-mission-tab">
+							<h2 class="mb-3 text-primary fw-bold">Our Mission</h2>
+							<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, eveniet voluptates eligendi maxime ad. Quas commodi distinctio modi, aspernatur, quos neque omnis magnam voluptatibus, sapiente fugiat cupiditate velit impedit praesentium.</p>
+							<p>Reprehenderit hic illo, nulla autem odit molestiae molestias, dolores accusantium eos? Ut aspernatur fuga labore eius sequi nihil sit iusto, enim. Aliquam, cumque! Quaerat inventore illo dicta, exercitationem natus ducimus?</p>
+							<p class="mt-5">
+								<a href="#" class="btn btn-primary me-4">Donate Now</a>
+								<a href="#" class="link-more">Learn More <span class="icon-chevron-right"></span></a>
+							</p>
+						</div>
+						<div class="tab-pane fade" id="pills-values" role="tabpanel" aria-labelledby="pills-values-tab">
+							<h2 class="mb-3 text-primary fw-bold">Our Values</h2>
+							<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, eveniet voluptates eligendi maxime ad. Quas commodi distinctio modi, aspernatur, quos neque omnis magnam voluptatibus, sapiente fugiat cupiditate velit impedit praesentium.</p>
+							<p>Reprehenderit hic illo, nulla autem odit molestiae molestias, dolores accusantium eos? Ut aspernatur fuga labore eius sequi nihil sit iusto, enim. Aliquam, cumque! Quaerat inventore illo dicta, exercitationem natus ducimus?</p>
+							<p class="mt-5">
+								<a href="#" class="btn btn-primary me-4">Be A Volunteer</a>
+								<a href="#" class="link-more">Learn More <span class="icon-chevron-right"></span></a>
+							</p>
+						</div>
+						<div class="tab-pane fade" id="pills-history" role="tabpanel" aria-labelledby="pills-history-tab">
+
+							<h2 class="mb-3 text-primary fw-bold">Our History</h2>
+							<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, eveniet voluptates eligendi maxime ad. Quas commodi distinctio modi, aspernatur, quos neque omnis magnam voluptatibus, sapiente fugiat cupiditate velit impedit praesentium.</p>
+							<p>Reprehenderit hic illo, nulla autem odit molestiae molestias, dolores accusantium eos? Ut aspernatur fuga labore eius sequi nihil sit iusto, enim. Aliquam, cumque! Quaerat inventore illo dicta, exercitationem natus ducimus?</p>
+							<p class="mt-5">
+								<a href="#" class="btn btn-primary me-4">Be a Sponsor</a>
+								<a href="#" class="link-more">Learn More <span class="icon-chevron-right"></span></a>
+							</p>
+						</div>
+					</div>
+
+				</div>
+				<div class="col-lg-6">
+					<div class="overlap-imgs">
+						<img src="{% static 'meetup/images/img_v_2-min.jpg'%}" alt="Image" class="img-fluid rounded" data-aos="fade-up" data-aos="100">
+						<img src="{% static 'meetup/images/img_v_3-min.jpg'%}" alt="Image" class="img-fluid rounded" data-aos="fade-up" data-aos="200">
+					</div>
+				</div>		
+			</div>		
+		</div>		
+	</div>
+
+{% endblock %}
+
+{% block causes%}
+	<div class="section cause-section bg-light">
+
+		<div class="container">
+			<div class="row justify-content-center mb-5">
+				<div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="100">
+					<span class="subheading mb-3">Causes</span>
+					<h2 class="heading">Featured Causes</h2>
+					<p>Lorem ipsum dolor sit amet, consectetur adipisicing, elit. Animi quaerat, eaque asperiores quos natus, ratione.</p>
+
+					<div id="features-slider-nav" class="mt-5 d-flex justify-content-center">
+						<button  class="btn btn-primary prev d-flex align-items-center me-2" data-controls="prev"> <span class="icon-chevron-left"></span> <span class="ms-3">Prev</span></button>
+						<button class="btn btn-primary next d-flex align-items-center" data-controls="next"><span class="me-3">Next</span> <span class="icon-chevron-right"></span></button>
+					</div>
+				</div>
+			</div>	
+		</div>
+
+
+		<div class="container mb-5">
+			<div class="features-slider-wrap position-relative" data-aos="fade-up" data-aos-delay="200">
+				<div class="features-slider" id="features-slider">
+
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{% static 'meetup/images/img_v_1-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+
+								<h3><a href="#">Food for the Hungry</a></h3>
+								<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+
+								<div class="progress mb-2">
+									<div class="progress-bar" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">25%</div>
+								</div>
+
+								<div class="d-flex mb-4 justify-content-between amount">
+									<div>$509.00</div>
+									<div>$10,000.00</div>
+								</div>
+								<div>
+									<a href="#" class="btn btn-primary">Donate Now</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{% static 'meetup/images/img_v_2-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+								<h3><a href="#">Education for Children</a></h3>
+								<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+
+								<div class="progress mb-2">
+									<div class="progress-bar" role="progressbar" style="width: 68%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">68%</div>
+								</div>
+
+								<div class="d-flex mb-4 justify-content-between amount">
+									<div>$7,597.00</div>
+									<div>$10,000.00</div>
+								</div>
+								<div>
+									<a href="#" class="btn btn-primary">Donate Now</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{% static 'meetup/images/img_v_3-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+								<h3><a href="#">Support Livelihood</a></h3>
+								<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+
+								<div class="progress mb-2">
+									<div class="progress-bar" role="progressbar" style="width: 87%;" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100">87%</div>
+								</div>
+
+								<div class="d-flex mb-4 justify-content-between amount">
+									<div>$19,509.00</div>
+									<div>$25,000.00</div>
+								</div>
+								<div>
+									<a href="#" class="btn btn-primary">Donate Now</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{% static 'meetup/images/img_v_4-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+
+								<h3><a href="#">Food for the Hungry</a></h3>
+								<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+
+								<div class="progress mb-2">
+									<div class="progress-bar" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">25%</div>
+								</div>
+
+								<div class="d-flex mb-4 justify-content-between amount">
+									<div>$509.00</div>
+									<div>$10,000.00</div>
+								</div>
+								<div>
+									<a href="#" class="btn btn-primary">Donate Now</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{% static 'meetup/images/img_v_5-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+								<h3><a href="#">Education for Children</a></h3>
+								<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+
+								<div class="progress mb-2">
+									<div class="progress-bar" role="progressbar" style="width: 54%;" aria-valuenow="54" aria-valuemin="0" aria-valuemax="100">54%</div>
+								</div>
+
+								<div class="d-flex mb-4 justify-content-between amount">
+									<div>$6,031.00</div>
+									<div>$10,000.00</div>
+								</div>
+								<div>
+									<a href="#" class="btn btn-primary">Donate Now</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="item">
+						<div class="causes-item bg-white">
+							<a href="#"><img src="{% static 'meetup/images/img_v_6-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+							<div class="px-4 pb-5 pt-3">
+								<h3><a href="#">Support Livelihood</a></h3>
+								<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+
+								<div class="progress mb-2">
+									<div class="progress-bar" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">25%</div>
+								</div>
+
+								<div class="d-flex mb-4 justify-content-between amount">
+									<div>$509.00</div>
+									<div>$10,000.00</div>
+								</div>
+								<div>
+									<a href="#" class="btn btn-primary">Donate Now</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+
+
+				</div>
+			</div>
+		</div>
+
+
+	</div>		
+
+{%endblock%}
+{%block volunteer%}
+	<div class="section flip-section secondary-bg" style="background-image: url('images/img_v_4-min.jpg')">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-7 mx-auto text-center">
+					<span class="subheading-white mb-3 text-white" data-aos="fade-up">Help Now</span>
+					<h3 class="mb-4 heading text-white" data-aos="fade-up">Let's Help The Unfortunate People </h3>
+					<a href="#" class="btn btn-outline-white me-3" data-aos="fade-up" data-aos-delay="100">Become a Volunteer</a> <a href="#" class="btn btn-outline-white" data-aos="fade-up" data-aos-delay="200">Donate Now</a>
+				</div>		
+			</div>		
+		</div>		
+	</div>
+
+
+	<div class="section bg-light">
+		<div class="container">
+			<div class="row justify-content-between">
+				<div class="col-lg-5" data-aos="fade-up">
+					<span class="subheading mb-3">Impact</span>
+					<h2 class="heading mb-4">Explore various meetups across the globe.</h2>
+					<p>Be the first to register for an interesting life transforming events.</p>
+					<p>Increase your networking by meeting different people across the globe. make friends and get more connected</p>
+				</div>		
+				<div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+					<div class="row section-counter">
+						<div class="col-lg-6">
+							<div class="counter">
+								<i class="flaticon-social-services d-block text-secondary"></i>
+								
+								<span class="number countup">589</span>
+								<span class="d-block">Meetups</span>
+							</div>
+
+							<div class="counter">
+								<i class="flaticon-charity-money d-block text-secondary"></i>
+								<span class="number">$<span class="countup">920</span>M</span>
+								<span class="d-block">Donation</span>
+							</div>
+
+						</div>
+						<div class="col-lg-6">
+							<div class="counter mt-5">
+								<i class="flaticon-money-donation d-block text-secondary"></i>
+								<span class="number countup">4211</span>
+								<span class="d-block">Users</span>
+							</div>
+
+							<div class="counter">
+								<i class="flaticon-organs-donation d-block text-secondary"></i>
+								<span class="number countup">38</span>
+								<span class="d-block">Partners</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>		
+		</div>		
+	</div>
+{%endblock%}
+
+{%block help%}
+	<div class="section bg-light pt-0">
+		<div class="container">
+			<div class="row justify-content-center text-center">
+				<div class="col-lg-5 mb-5" data-aos="fade-up">
+					<span class="subheading mb-1">News Update</span>
+					<h2 class="heading mb-1">Our News</h2>
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+				</div>		
+			</div>
+			<div class="row">
+				<div class="col-lg-4 col-md-6">
+					<div class="causes-item bg-white">
+						<a href="#"><img src="{% static 'meetup/images/img_v_1-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+						<div class="px-4 pb-3 pt-3">
+							<span class="date">May 11, 2020</span>
+							<h3><a href="#">Food for the Hungry</a></h3>
+							<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+							<p><a href="#" class="d-flex align-items-center more2"><span>Read More</span> <span class="icon-chevron-right"></span></a></p>
+
+							
+						</div>
+					</div>
+				</div>		
+				<div class="col-lg-4 col-md-6">
+					<div class="causes-item bg-white">
+						<a href="#"><img src="{% static 'meetup/images/img_v_2-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+						<div class="px-4 pb-3 pt-3">
+							<span class="date">May 11, 2020</span>
+							<h3><a href="#">Education for Children</a></h3>
+							<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+							<p><a href="#" class="d-flex align-items-center more2"><span>Read More</span> <span class="icon-chevron-right"></span></a></p>
+							
+						</div>
+					</div>
+				</div>
+
+				<div class="col-lg-4 col-md-6">
+					<div class="causes-item bg-white">
+						<a href="#"><img src="{% static 'meetup/images/img_v_3-min.jpg'%}" alt="Image" class="img-fluid mb-4 rounded"></a>
+						<span class="date">May 11, 2020</span>
+						<div class="px-4 pb-3 pt-3">
+							<h3><a href="#">Support Livelihood</a></h3>
+							<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta labore eligendi tempora laudantium voluptate, amet ad libero facilis nihil officiis.</p>
+							<p><a href="#" class="d-flex align-items-center more2"><span>Read More</span> <span class="icon-chevron-right"></span></a></p>
+							
+						</div>
+					</div>
+				</div>
+
+				
+
+			</div>	
+
+			
+		</div>		
+	</div>
+{%endblock%}
+
+
+	
+
+	<div class="site-footer">
+		<div class="container">
+
+			<div class="row">
+				<div class="col-6 col-sm-6 col-md-6 col-lg-3">
+					<div class="widget">
+						<h3>Navigation</h3>
+						<ul class="list-unstyled float-left links">
+							<li><a href="{%url 'about'%}">About us</a></li>
+							<li><a href="{% url 'meetup'%}">Meetup</a></li>
+							{%if not request.user.is_authenticated%}
+							<li><a href="{%url 'register'%}">Register</a></li>
+							<li><a href="{%url 'login'%}">Login</a></li>
+							{%endif%}
+							
+						</ul>
+					</div> <!-- /.widget -->
+				</div> <!-- /.col-lg-3 -->
+
+				<div class="col-6 col-sm-6 col-md-6 col-lg-3">
+					<div class="widget">
+						<h3>Links</h3>
+						<ul class="list-unstyled float-left links">
+							<li><a href="#">Contact</a></li>
+							{%if request.user.is_authenticated%}
+					
+							<li><a href="{% url 'create-meetups'%}">Add Meetup</a></li>
+							<li><a href="{% url 'user-meetups' request.user.id%}">Meetups</a></li>
+							<li><a href="{% url 'user-speakers' request.user.id%}">Speakers</a></li>
+							{%endif%}
+						</ul>
+					</div> <!-- /.widget -->
+				</div> <!-- /.col-lg-3 -->
+
+				<div class="col-6 col-sm-6 col-md-6 col-lg-3">
+					<div class="widget">
+						<h3>Services</h3>
+						<ul class="list-unstyled float-left links">
+							<li><a href="#">Causes</a></li>
+							<li><a href="#">Volunteer</a></li>
+							<li><a href="#">Terms</a></li>
+						</ul>
+					</div> <!-- /.widget -->
+				</div> <!-- /.col-lg-3 -->
+
+
+				<div class="col-6 col-sm-6 col-md-6 col-lg-3">
+					<div class="widget">
+						<h3>Contact</h3>
+						<address>43 Raymouth Rd. Baltemoer, London 3910</address>
+						<ul class="list-unstyled links mb-4">
+							<li><a href="tel://11234567890">+1(123)-456-7890</a></li>
+							<li><a href="tel://11234567890">+1(123)-456-7890</a></li>
+							<li><a href="mailto:info@mydomain.com">info@mydomain.com</a></li>
+						</ul>
+
+						<h3>Connect</h3>
+						<ul class="list-unstyled social">
+							<li><a href="#"><span class="icon-instagram"></span></a></li>
+							<li><a href="#"><span class="icon-twitter"></span></a></li>
+							<li><a href="#"><span class="icon-facebook"></span></a></li>
+							<li><a href="#"><span class="icon-linkedin"></span></a></li>
+							<li><a href="#"><span class="icon-pinterest"></span></a></li>
+							<li><a href="#"><span class="icon-dribbble"></span></a></li>
+						</ul>
+
+					</div> <!-- /.widget -->
+				</div> <!-- /.col-lg-3 -->
+
+			</div> <!-- /.row -->
+
+
+			<div class="row mt-5">
+				<div class="col-12 text-center">
+					<p class="copyright">Copyright &copy;<script>document.write(new Date().getFullYear());</script>. All Rights Reserved. &mdash; Designed with love by <a href="https://untree.co">Untree.co</a> <!-- License information: https://untree.co/license/ -->
+					</p>
+				</div>
+			</div>
+		</div> <!-- /.container -->
+	</div> <!-- /.site-footer -->
+
+
+
+
+
+
+
+	<!-- Preloader -->
+	<div id="overlayer"></div>
+	<div class="loader">
+		<div class="spinner-border text-primary" role="status">
+			<span class="visually-hidden">Loading...</span>
+		</div>
+	</div>
+
+	<script src="{% static 'meetup/js/bootstrap.bundle.min.js'%}"></script>
+	<script src="{% static 'meetup/js/tiny-slider.js'%}"></script>
+
+	<script src="{% static 'meetup/js/flatpickr.min.js'%}"></script>
+	<script src="{% static 'meetup/js/glightbox.min.js'%}"></script>
+
+
+	<script src="{% static 'meetup/js/aos.js'%}"></script>
+	<script src="{% static 'meetup/js/navbar.js'%}"></script>
+	<script src="{% static 'meetup/js/counter.js'%}"></script>
+	<script src="{% static 'meetup/js/custom.js'%}"></script>
+</body>
+</html>
